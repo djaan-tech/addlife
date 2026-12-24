@@ -34,7 +34,7 @@ El diagrama resume el diseño conceptual. El panel de Power BI se elaboró como 
 
 El panel reúne cinco vistas de gestión en una página, desde los gastos hasta la distribución de los casos atendidos.
 
-<!-- Pendiente de validar en Cloudinary ![Panel de Power BI con indicadores económicos, satisfacción por edad, devoluciones por modelo y distribución de casos](https://res.cloudinary.com/gljko2zb/image/upload/tech/addlife/panel.png) -->
+![Panel de Power BI con indicadores económicos, satisfacción por edad, devoluciones por modelo y distribución de casos](https://res.cloudinary.com/gljko2zb/image/upload/v1798116724/tech/addlife/panel.png)
 
 | Pregunta | Dato visible en el panel | Cómo interpretarlo |
 | --- | ---: | --- |
