@@ -2,6 +2,8 @@
 
 # AddLife
 
+**[Ver la presentación de AddLife ↗](https://djaan-addlife.vercel.app/)**
+
 **Diseño de servicios · AWS Lambda · DynamoDB · Amazon S3 · Apache HTTP Server · Power BI**
 
 AddLife es un proyecto académico en equipo sobre seguimiento remoto de personas mayores y pacientes crónicos. El caso estudia cómo conectar un dispositivo con un hospital y qué información necesita el equipo que gestiona el servicio.

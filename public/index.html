@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AddLife · Seguimiento remoto y gestión del servicio</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 6vw 3rem;max-width:1280px;background:#eff5f3;color:#12383b;font:17px/1.55 system-ui,sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #bad2ce;gap:12px}
+a{color:#006958;text-underline-offset:4px}strong{font-size:24px;letter-spacing:-1px}
+h1{font-size:clamp(42px,6vw,82px);letter-spacing:-.055em;line-height:1.04;margin:14px 0 24px;max-width:18ch}
+p{max-width:68ch}small{display:block;color:#076959;font-weight:bold;letter-spacing:.1em;margin-top:3rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:2px;margin:36px 0;background:#366561;border-radius:16px;overflow:hidden}
+dl div{padding:24px;background:#103e40;color:white;display:flex;flex-direction:column-reverse;justify-content:end}
+dt{font-size:15px}dd{margin:0;font-size:40px;font-weight:600;letter-spacing:-2px;color:#99efd6}
+img{display:block;width:100%;border-radius:12px}h2{letter-spacing:-.04em;font-size:32px;line-height:1.15}footer{margin-top:30px;border-top:1px solid #bad2ce;border-bottom:none;font-size:14px}
+</style>
+<header><strong>AddLife</strong><a href="https://github.com/djaan-tech/addlife">Proyecto en GitHub ↗</a></header>
+<main>
+<small>PROYECTO ACADÉMICO · POWER BI</small>
+<h1>Del dispositivo al hospital</h1>
+<p>¿Cómo saber si las mediciones llegan al hospital entre consultas? En AddLife estudiamos el seguimiento remoto de personas mayores y pacientes crónicos. El equipo analizó fallos de transmisión y diseñó un servicio para procesar los datos de cada dispositivo.</p>
+<dl>
+<div><dt>Dispositivos activos el último año</dt><dd>2.300</dd></div>
+<div><dt>Valoraciones positivas</dt><dd>1.844</dd></div>
+<div><dt>Devoluciones</dt><dd>146</dd></div>
+<div><dt>Casos críticos</dt><dd>1.945</dd></div>
+</dl>
+<h2>El servicio en cinco gráficas</h2>
+<p>El panel reúne gastos, actividad, satisfacción, devoluciones y distribución de casos. Pulsa sobre la imagen para ampliar el informe.</p>
+<a href="https://res.cloudinary.com/gljko2zb/image/upload/v1798116724/tech/addlife/panel.png"><img alt="Ampliar panel de gestión de AddLife en Power BI" src="https://res.cloudinary.com/gljko2zb/image/upload/v1798116724/tech/addlife/panel.png"></a>
+<h2>Cómo estudiamos las incidencias</h2>
+<p>Utilizamos un diagrama de Pareto para priorizar problemas de recepción, transmisión y configuración de métricas. Para procesar y almacenar los eventos propusimos una arquitectura con AWS Lambda, DynamoDB y Amazon S3.</p>
+<p>En el panel, el grupo más numeroso reúne 565 de los 1.945 casos críticos (29,05 %). Las cifras pertenecen al ejercicio académico y no permiten evaluar la eficacia clínica del servicio.</p>
+</main>
+<footer>AddLife <a href="https://github.com/djaan-tech/addlife/blob/main/casos.csv">Consultar recuento por sector ↗</a></footer>
+</html>
