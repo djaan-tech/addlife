@@ -2,7 +2,7 @@
 
 # AddLife
 
-**[Ver la presentación de AddLife ↗](https://djaan-addlife.vercel.app/)**
+**[→ AddLife](https://djaan-addlife.vercel.app/)**
 
 **Diseño de servicios · AWS Lambda · DynamoDB · Amazon S3 · Apache HTTP Server · Power BI**
 
